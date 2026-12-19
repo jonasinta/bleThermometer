@@ -1,7 +1,7 @@
 #include "CircularBuffer.h"
 
 // RTC slow memory variables
-RTC_DATA_ATTR uint16_t EpochBuff[BUFFER_SIZE] = {0};
+RTC_DATA_ATTR uint32_t EpochBuff[BUFFER_SIZE] = {0};
 RTC_DATA_ATTR float Float1[BUFFER_SIZE] = {0};
 RTC_DATA_ATTR float Float2[BUFFER_SIZE] = {0};
 RTC_DATA_ATTR float Float3[BUFFER_SIZE] = {0};

@@ -9,7 +9,8 @@ int sendData(const char* data);
 
 
 // Define the buffer size
-constexpr size_t BUFFER_SIZE = 545; // Adjusted to fit within RTC slow memory constraints
+constexpr size_t BUFFER_SIZE = 475; // Adjusted to fit within RTC slow memory constraints
+//constexpr size_t BUFFER_SIZE = 545; // Adjusted to fit within RTC slow memory constraints
 //constexpr size_t BUFFER_SIZE = 582;
 // 582 elements of buffer has been worked out by estimating then reducing by one at a time untill 
 // compiler did not report slow memory overflow, which resuletd in 582 elements
@@ -17,7 +18,7 @@ constexpr size_t BUFFER_SIZE = 545; // Adjusted to fit within RTC slow memory co
 // 14 bytes for each buffer size set 
 
 // Declare buffer and related variables in RTC slow memory
-extern RTC_DATA_ATTR uint16_t EpochBuff[BUFFER_SIZE];
+extern RTC_DATA_ATTR uint32_t EpochBuff[BUFFER_SIZE];
 extern RTC_DATA_ATTR float Float1[BUFFER_SIZE];
 extern RTC_DATA_ATTR float Float2[BUFFER_SIZE];
 extern RTC_DATA_ATTR float Float3[BUFFER_SIZE];
